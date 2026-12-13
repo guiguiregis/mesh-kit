@@ -2,6 +2,12 @@ import { getEngine, Problem, type Result } from "@/server/engine"
 
 const MAX_BODY = 65_536
 
+/**
+ * Dispatch a request to the engine.
+ * @param request 
+ * @param path 
+ * @returns 
+ */
 async function dispatch(request: Request, path: string[]) {
   const denied = assertWrite(request)
   if (denied) return denied
