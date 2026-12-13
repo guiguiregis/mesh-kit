@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:meshline-test;DB_CLOSE_DELAY=-1
+
+meshline:
+  seed: false
+  agent:
+    auto: false
