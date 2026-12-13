@@ -8,3 +8,5 @@ web/node_modules/
 web/.next/
 web/.env*.local
 *.log
+AGENTS.md
+**/AGENTS.md
